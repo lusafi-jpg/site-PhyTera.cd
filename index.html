@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhyTera - Agriculture Connectée</title>
+    <meta name="description"
+        content="PhyTera est une startup agritech congolaise spécialisée dans la surveillance intelligente des cultures grâce à l'IoT, les drones et l'IA.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="#accueil" class="brand-logo">
+                <img src="img/logo.png" alt="PhyTera" id="logo-img" style="max-height: 50px; margin-right: 10px;"
+                    onerror="this.onerror=null; this.src=''; this.alt='PhyTera'; this.parentNode.innerHTML='<i class=\'fa-solid fa-leaf\'></i> Phy<span>Tera</span>';">
+            </a>
+            <nav class="nav-links">
+                <a href="#accueil">Accueil</a>
+                <a href="#a-propos">À propos</a>
+                <a href="#equipe">Équipe</a>
+                <a href="#surveillance">Surveillance & Drones</a>
+                <a href="#ia">Intelligence Artificielle</a>
+                <a href="#fonctionnement">Fonctionnement</a>
+                <a href="#impact">Impact</a>
+                <a href="#blog">Blog</a>
+            </nav>
+            <a href="#contact" class="btn btn-primary nav-contact">Contactez-nous</a>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="scroll-container" id="scrollContainer">
+
+        <!-- Accueil -->
+        <section id="accueil" class="hero section">
+            <div class="hero-content">
+                <h1>L'agriculture du futur en RDC</h1>
+                <p>Surveillance intelligente des cultures par l'Internet des Objets (IoT), Drones et l'Intelligence
+                    Artificielle. Augmentez vos rendements, réduisez vos pertes.</p>
+                <div class="hero-actions">
+                    <a href="#surveillance" class="btn btn-primary nav-btn">Découvrir nos solutions</a>
+                    <a href="#contact" class="btn btn-outline nav-btn">Demander une démo</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>98%</h3>
+                        <p>Précision des données</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>-30%</h3>
+                        <p>Economie d'eau</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>Surveillance active</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- À propos -->
+        <section id="a-propos" class="about section">
+            <div class="content-wrapper">
+                <div class="section-title">
+                    <h2>À propos de PhyTera</h2>
+                    <p>Notre mission, notre vision et nos valeurs pour transformer l'agriculture congolaise.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <i class="fa-solid fa-bullseye card-icon"></i>
+                        <h3>Notre Mission</h3>
+                        <p>Améliorer les rendements agricoles tout en réduisant les pertes et la consommation d'eau
+                            grâce à des outils technologiques de pointe.</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fa-solid fa-eye card-icon"></i>
+                        <h3>Notre Vision</h3>
+                        <p>Devenir le leader de l'Agritech en RDC en démocratisant l'accès à l'agriculture intelligente
+                            pour tous les exploitants.</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fa-solid fa-handshake card-icon"></i>
+                        <h3>Nos Valeurs</h3>
+                        <p>Innovation continue, engagement social, durabilité environnementale et professionnalisme
+                            envers chaque agriculteur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Équipe / CEO -->
+        <section id="equipe" class="team section bg-dark">
+            <div class="content-wrapper">
+                <div class="section-title light-text">
+                    <h2>Notre Équipe</h2>
+                    <p>Des visionnaires au service de l'agriculture africaine.</p>
+                </div>
+                <div class="team-grid-multi">
+                    <!-- CEO -->
+                    <div class="team-member-card featured">
+                        <div class="member-photo">
+                            <img src="img/ceo.jpg" alt="Christian Emmanuel Nianga Lusafi"
+                                onerror="this.onerror=null; this.src=''; this.parentElement.innerHTML='<div class=\'member-initials\'>CN</div>';">
+                        </div>
+                        <h4>Christian Emmanuel Nianga Lusafi</h4>
+                        <span class="member-role ceo-badge">Fondateur &amp; CEO</span>
+                        <div class="member-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <!-- Membre 2 -->
+                    <div class="team-member-card">
+                        <div class="member-photo">
+                            <div class="member-initials">DM</div>
+                        </div>
+                        <h4>Dieu-merci Mvemba</h4>
+                        <span class="member-role">Responsable Technique</span>
+                        <div class="member-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <!-- Membre 3 -->
+                    <div class="team-member-card">
+                        <div class="member-photo">
+                            <div class="member-initials">SM</div>
+                        </div>
+                        <h4>Saphir Munganga Wamukad</h4>
+                        <span class="member-role"></span>
+                        <div class="member-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <!-- Membre 4 -->
+                    <div class="team-member-card">
+                        <div class="member-photo">
+                            <div class="member-initials">CY</div>
+                        </div>
+                        <h4>Cathy Yapepe</h4>
+                        <span class="member-role">Responsable Agronomique</span>
+                        <div class="member-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solutions: Surveillance & Drones -->
+        <section id="surveillance" class="solutions section bg-light">
+            <div class="content-wrapper">
+                <div class="split-layout">
+                    <div class="split-content">
+                        <h2>Surveillance IoT & Drones</h2>
+                        <p>Nos capteurs IoT et nos drones agricoles offrent une couverture totale de votre exploitation,
+                            réalisant une analyse multicouche de la terre aux airs.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-plane-up"></i> Drones pour la cartographie et la vigie aérienne
+                            </li>
+                            <li><i class="fa-solid fa-droplet"></i> Humidité et composition du sol</li>
+                            <li><i class="fa-solid fa-temperature-half"></i> Température du sol et de l'air</li>
+                            <li><i class="fa-solid fa-cloud-rain"></i> Conditions climatiques globales</li>
+                        </ul>
+                    </div>
+                    <div class="split-image placeholder-img">
+                        <img src="img/WhatsApp Image 2026-06-05 at 15.23.00.jpeg" alt="Sensors and Drones PhyTera"
+                            loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solutions: IA -->
+        <section id="ia" class="solutions section">
+            <div class="content-wrapper">
+                <div class="split-layout reverse">
+                    <div class="split-content">
+                        <h2>Intelligence Artificielle</h2>
+                        <p>Ne vous contentez plus de données brutes. Notre plateforme fusionne les données satellites,
+                            des drones et des capteurs au sol pour anticiper les menaces.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-brain"></i> Détection du stress hydrique</li>
+                            <li><i class="fa-solid fa-bug"></i> Prévention des risques de maladies</li>
+                            <li><i class="fa-solid fa-bell"></i> Alertes et recommandations automatiques</li>
+                            <li><i class="fa-solid fa-chart-line"></i> Tableaux de bord et rapports</li>
+                        </ul>
+                    </div>
+                    <div class="split-image placeholder-img">
+                        <img src="img/WhatsApp Image 2026-06-05 at 15.35.18.jpeg"
+                            alt="Intelligence artificielle PhyTera" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comment ça marche -->
+        <section id="fonctionnement" class="how-it-works section bg-dark">
+            <div class="content-wrapper">
+                <div class="section-title light-text">
+                    <h2>Comment ça marche ?</h2>
+                    <p>Un processus simple et automatisé de la collecte à la décision.</p>
+                </div>
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-icon"><i class="fa-brands fa-hubspot"></i></div>
+                        <h4>1. Déploiement</h4>
+                        <p>Capteurs & Drones sur le champ</p>
+                    </div>
+                    <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    <div class="step">
+                        <div class="step-icon"><i class="fa-solid fa-database"></i></div>
+                        <h4>2. Collecte</h4>
+                        <p>Transmission des données</p>
+                    </div>
+                    <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    <div class="step">
+                        <div class="step-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h4>3. Analyse</h4>
+                        <p>Traitement par l'IA</p>
+                    </div>
+                    <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    <div class="step">
+                        <div class="step-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h4>4. Alertes</h4>
+                        <p>Recommandations envoyées</p>
+                    </div>
+                    <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    <div class="step">
+                        <div class="step-icon"><i class="fa-solid fa-person-digging"></i></div>
+                        <h4>5. Action</h4>
+                        <p>Décision de l'agriculteur</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact -->
+        <section id="impact" class="impact section">
+            <div class="content-wrapper">
+                <div class="section-title">
+                    <h2>Notre Impact</h2>
+                    <p>Des résultats concrets pour nos partenaires agricoles.</p>
+                </div>
+                <div class="impact-stats">
+                    <div class="stat-card">
+                        <h3 class="counter" data-target="40">0</h3><span>%</span>
+                        <p>Réduction de la consommation d'eau</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="counter" data-target="25">0</h3><span>%</span>
+                        <p>Réduction des pertes agricoles</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="counter" data-target="35">0</h3><span>%</span>
+                        <p>Amélioration du rendement</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="counter" data-target="150">0</h3><span>+</span>
+                        <p>Agriculteurs accompagnés</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog -->
+        <section id="blog" class="blog section bg-light">
+            <div class="content-wrapper">
+                <div class="section-title">
+                    <h2>Actualités & Blog</h2>
+                    <p>Découvrez nos dernières innovations, conseils et activités.</p>
+                </div>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="img\6a60eb55-15ae-4431-a687-abeaa01a3022.jpg" alt="Agriculture Intelligente"
+                                loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-category">Drones & IoT</span>
+                            <h3>Pourquoi combiner Drones et IoT ?</h3>
+                            <p>Découvrez les avantages d'une observation multicouche de vos champs.</p>
+                            <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="img/WhatsApp Image 2026-04-04 at 22.53.57.jpeg" alt="Innovations" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-category">Innovations</span>
+                            <h3>Mise à jour: La nouvelle IA de prévision</h3>
+                            <p>Notre nouvel algorithme prévoit les maladies fongiques avec 96% de précision.</p>
+                            <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="img/WhatsApp Image 2026-06-05 at 15.01.53.jpeg" alt="Activités" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-category">Activités</span>
+                            <h3>PhyTera au Sommet AgriTech de Kinshasa</h3>
+                            <p>Retour sur notre participation au plus grand événement agricole d'Afrique Centrale.</p>
+                            <a href="#" class="read-more">Lire la suite <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Footer -->
+        <section id="contact" class="contact section">
+            <div class="content-wrapper wrapper-contact">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <h2>Prêt à transformer votre agriculture ?</h2>
+                        <p>Contactez notre équipe pour découvrir comment les solutions PhyTera s'adaptent à vous.</p>
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>Kinshasa, RDC</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+243854066780</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>phytera26@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Nom complet" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Adresse Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Téléphone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Envoyer</button>
+                    </form>
+                </div>
+
+                <footer class="footer-horizontal">
+                    <p>&copy; 2026 PhyTera. Tous droits réservés.</p>
+                </footer>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
